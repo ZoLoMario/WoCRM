@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Dọn 18/12/2026: file mật và file sinh ra, không đưa lên git
+node_modules/
